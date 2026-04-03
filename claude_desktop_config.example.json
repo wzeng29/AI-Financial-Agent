@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "budget-agent": {
+      "command": "python",
+      "args": [
+        "C:\\Program Files\\code\\budget\\mcp_server.py"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "your_openai_api_key_here",
+        "OPENAI_MODEL": "gpt-5-mini",
+        "AGENT_MODEL": "gpt-5-mini"
+      }
+    }
+  }
+}

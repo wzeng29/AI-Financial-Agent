@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+
+csv/
+
+*.log
+*.tmp
+*.bak
+
+.DS_Store
+Thumbs.db
